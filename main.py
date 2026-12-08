@@ -24,6 +24,7 @@ ENTRY = (
 
 
 def main() -> None:
+    assert 1 <= len(ENTRY) <= 1000, "ENTRY must be 1-1000 characters (bounty gate)"
     output_dir = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
     path = os.path.join(output_dir, "entry.txt")
